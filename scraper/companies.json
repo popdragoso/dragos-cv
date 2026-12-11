@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-27T06:22:45.527Z",
+ "checkedAt": "2026-12-11T22:07:03.386Z",
  "boards": [
   {
    "slug": "abacum",
@@ -112,6 +112,10 @@
   {
    "slug": "braze",
    "ats": "greenhouse"
+  },
+  {
+   "slug": "bunq",
+   "ats": "recruitee"
   },
   {
    "slug": "cabify",
@@ -536,10 +540,6 @@
   {
    "slug": "sorare",
    "ats": "ashby"
-  },
-  {
-   "slug": "spotify",
-   "ats": "lever"
   },
   {
    "slug": "staffbase",
