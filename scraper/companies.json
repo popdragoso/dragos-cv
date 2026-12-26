@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-11T22:07:03.386Z",
+ "checkedAt": "2026-12-26T11:47:40.932Z",
  "boards": [
   {
    "slug": "abacum",
@@ -254,10 +254,6 @@
    "ats": "greenhouse"
   },
   {
-   "slug": "freenow",
-   "ats": "greenhouse"
-  },
-  {
    "slug": "fullstory",
    "ats": "ashby"
   },
@@ -267,10 +263,6 @@
   },
   {
    "slug": "gainsight",
-   "ats": "smartrecruiters"
-  },
-  {
-   "slug": "gameloft",
    "ats": "smartrecruiters"
   },
   {
@@ -392,10 +384,6 @@
   {
    "slug": "mirakl",
    "ats": "greenhouse"
-  },
-  {
-   "slug": "miro",
-   "ats": "ashby"
   },
   {
    "slug": "mixpanel",
